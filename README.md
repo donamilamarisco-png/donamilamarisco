@@ -1,5 +1,5 @@
 # donamilamarisco
-Camarão que dorme a onde leva até a marisqueira da Dona mila👌😋
+Camarão que dorme a onde leva até a marisqueira da Dona mila
 <!DOCTYPE html>
 <html lang="pt-AO">
 <head>
